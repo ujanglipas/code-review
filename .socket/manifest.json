@@ -1,0 +1,39 @@
+{
+  "patches": {
+    "pkg:npm/axios@1.7.2": {
+      "uuid": "0a4b4229-61dc-4831-b033-36cda12fa8c8",
+      "exportedAt": "Fri, 16 Jan 2026 16:14:32 GMT",
+      "files": {
+        "package/dist/axios.min.js": {
+          "beforeHash": "ab3a2b3bec363195b317783d95be8902c5df827147b7e4caf2dc8f2178a6b07d",
+          "afterHash": "265c826d050c3c9724680bd59552dac5845dce3db1cb753aa3b0806103355145"
+        },
+        "package/dist/esm/axios.min.js": {
+          "beforeHash": "05887ed0f1d2ea591fbc54613da8b4eab4a4919d061b778cfec73319ff1a1095",
+          "afterHash": "5745cfbd208937e0573a98103223b940e913bdd8f61a3c88ee7c02db5afba01f"
+        },
+        "package/dist/node/axios.cjs": {
+          "beforeHash": "98989b6b9e09183215c65892adf2985ed81655ae3cfcece0edb5f6fee3101eab",
+          "afterHash": "26f34b07327b468651fc0b6a6e645efe2354cbaea3957f7de1b202807ee24454"
+        },
+        "package/lib/adapters/http.js": {
+          "beforeHash": "5e0c1b2dd236c4b4ecddad2e47056c682f2080c41a21a627c042ce2f1852a3a9",
+          "afterHash": "7cb76628a5e6b85549a7b0d98c761a121fae98df77c90203854690bdaa04d983"
+        }
+      },
+      "vulnerabilities": {
+        "GHSA-8hc4-vh64-cxmj": {
+          "cves": [
+            "CVE-2024-39338"
+          ],
+          "summary": "Server-Side Request Forgery in axios",
+          "severity": "HIGH",
+          "description": "axios 1.7.2 allows SSRF via unexpected behavior where requests for path relative URLs get processed as protocol relative URLs."
+        }
+      },
+      "description": "",
+      "license": "MIT",
+      "tier": "free"
+    }
+  }
+}
